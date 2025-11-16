@@ -1,0 +1,52 @@
+.taskItem {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 8px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.taskItem:hover {
+    background: #f0f0f0;
+    transform: translateX(4px);
+}
+
+.taskItem.completed {
+    opacity: 0.6;
+}
+
+.taskItem.completed .taskText {
+    text-decoration: line-through;
+}
+
+.taskCheckbox {
+    width: 20px;
+    height: 20px;
+    margin-right: 12px;
+    cursor: pointer;
+}
+
+.taskText {
+    flex: 1;
+    font-size: 1rem;
+    color: #333;
+}
+
+.taskDelete {
+    background: #ff4757;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.3s;
+}
+
+.taskDelete:hover {
+    background: #ee5a6f;
+    transform: scale(1.05);
+}
+
